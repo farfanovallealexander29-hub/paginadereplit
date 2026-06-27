@@ -1,0 +1,85 @@
+uploads = []
+
+[[generated]]
+id = "VFppGZsj_LJ8c74Po-uUY"
+uri = "file://artifacts/nero-landing/src/assets/hero-bg.png"
+type = "image"
+title = "Hero fast food spread"
+
+[[generated]]
+id = "M_RZSgz1efn6lvDFi6K_l"
+uri = "file://artifacts/nero-landing/src/assets/about.png"
+type = "image"
+title = "Cozy local kitchen prep"
+
+[[generated]]
+id = "nOQUmHHTnSwxW9uiyFQPH"
+uri = "file://artifacts/nero-landing/src/assets/desayuno-completo.png"
+type = "image"
+title = "Desayuno Completo"
+
+[[generated]]
+id = "cY3c7PdzJITsdhxypez8U"
+uri = "file://artifacts/nero-landing/src/assets/sandwich.png"
+type = "image"
+title = "Sandwich de Huevo"
+
+[[generated]]
+id = "sy_A4fm5hBAo0MFZ8RdrO"
+uri = "file://artifacts/nero-landing/src/assets/avena.png"
+type = "image"
+title = "Avena con Frutas"
+
+[[generated]]
+id = "YJwZLvpAQUTirVP3mo5Is"
+uri = "file://artifacts/nero-landing/src/assets/wrap.png"
+type = "image"
+title = "Wrap Vegano"
+
+[[generated]]
+id = "G_HjM0bLjM5VkLTOX5RbE"
+uri = "file://artifacts/nero-landing/src/assets/burger.png"
+type = "image"
+title = "Hamburguesa Vegetal"
+
+[[generated]]
+id = "7gXjJjXT5CIwPTVGa4r63"
+uri = "file://artifacts/nero-landing/src/assets/papas.png"
+type = "image"
+title = "Papa Frita Clasica"
+
+[[generated]]
+id = "iiAirDHRy1BOJUzQj0uD9"
+uri = "file://artifacts/nero-landing/src/assets/tequenos.png"
+type = "image"
+title = "Tequenos de Queso"
+
+[[generated]]
+id = "zIE7nbIRmfbUK85eYhTdo"
+uri = "file://artifacts/nero-landing/src/assets/chifles.png"
+type = "image"
+title = "Chifles Platanos Fritos"
+
+[[outputs]]
+id = "pCY9rOh5EG6tsq26BdqXg"
+uri = "file://artifacts/nero-landing/src/assets/jugo.png"
+type = "image"
+title = "Fresh natural fruit juice glass"
+
+[[outputs]]
+id = "Ck4Iu_LWU8_Bhj6HDXWcj"
+uri = "file://artifacts/nero-landing/src/assets/ensalada.png"
+type = "image"
+title = "Fresh green salad with tomatoes and avocado"
+
+[[outputs]]
+id = "XKu42f4WaZA1NfikKyepD"
+uri = "file://artifacts/nero-landing/src/assets/arroz.png"
+type = "image"
+title = "Plate of brown rice with beans and vegetables"
+
+[[outputs]]
+id = "mDDnAD8MIGXRSIj80JDMO"
+uri = "file://artifacts/nero-landing/src/assets/yuca.png"
+type = "image"
+title = "Fried cassava yuca chips with dipping sauce"
