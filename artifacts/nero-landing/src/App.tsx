@@ -150,8 +150,8 @@ function Hero() {
     <section id="inicio" className="relative min-h-[100dvh] flex items-center pt-20 overflow-hidden">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
-        <img src={heroBg} alt="Comida rápida deliciosa" className="w-full h-full object-cover object-center" />
-        <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/80 to-background/40 dark:from-background dark:via-background/90 dark:to-background/60"></div>
+        <img src={heroBg} alt="Comida rápida deliciosa" className="w-full h-full object-cover object-center brightness-110 contrast-105" />
+        <div className="absolute inset-0 bg-gradient-to-r from-white/80 via-white/45 to-white/10"></div>
       </div>
 
       <div className="container relative z-10 mx-auto px-4 md:px-6">
@@ -486,7 +486,7 @@ function ContactCTA() {
 
 function Footer() {
   return (
-    <footer className="bg-foreground text-background py-16">
+    <footer className="bg-[#1a1a3e] text-white py-16">
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid md:grid-cols-3 gap-12 mb-12 border-b border-background/10 pb-12">
           <div>
