@@ -108,16 +108,16 @@
   --elevate-2: rgba(0,0,0, .08);
 
   --background: 240 10% 6%;
-  --foreground: 0 0% 97%;
+  --foreground: 330 90% 70%;
 
   --border: 240 8% 18%;
 
   --card: 240 10% 10%;
-  --card-foreground: 0 0% 97%;
+  --card-foreground: 330 90% 70%;
   --card-border: 240 8% 18%;
 
   --sidebar: 240 10% 6%;
-  --sidebar-foreground: 0 0% 97%;
+  --sidebar-foreground: 330 90% 70%;
   --sidebar-border: 240 8% 18%;
   --sidebar-primary: 33 100% 50%;
   --sidebar-primary-foreground: 0 0% 100%;
@@ -126,7 +126,7 @@
   --sidebar-ring: 33 100% 50%;
 
   --popover: 240 10% 10%;
-  --popover-foreground: 0 0% 97%;
+  --popover-foreground: 330 90% 70%;
   --popover-border: 240 8% 18%;
 
   --primary: 33 100% 50%;
