@@ -373,22 +373,27 @@ function Location() {
             whileInView="visible"
             viewport={{ once: true, margin: "-100px" }}
             variants={fadeInUp}
-            className="lg:col-span-2 bg-muted rounded-3xl border border-border overflow-hidden min-h-[400px] flex items-center justify-center relative shadow-inner"
+            className="lg:col-span-2 rounded-3xl border border-border overflow-hidden min-h-[400px] relative shadow-inner"
           >
-            {/* Map Placeholder */}
-            <div className="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-primary via-background to-background"></div>
-            <div className="absolute inset-0 opacity-[0.03]" style={{ backgroundImage: 'radial-gradient(hsl(var(--foreground)) 1px, transparent 1px)', backgroundSize: '24px 24px' }}></div>
-            
-            <div className="relative z-10 bg-background/90 backdrop-blur-md p-6 rounded-2xl shadow-xl border border-border text-center max-w-sm mx-auto">
-              <div className="w-16 h-16 bg-primary/20 text-primary rounded-full flex items-center justify-center mx-auto mb-4">
-                <Map size={32} />
-              </div>
-              <h4 className="font-bold text-xl text-foreground mb-2">Nero de la 375</h4>
-              <p className="text-muted-foreground mb-4">Calle Tullu Mayu, Perú</p>
-              <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" className="text-primary font-bold hover:underline flex items-center justify-center gap-1">
-                Abrir en Maps <ChevronRight size={16} />
-              </a>
-            </div>
+            <iframe
+              title="Ubicación Nero de la 375"
+              src="https://maps.google.com/maps?q=Calle+Tullu+Mayu,+Per%C3%BA&output=embed&hl=es&z=16"
+              width="100%"
+              height="100%"
+              style={{ border: 0, minHeight: "400px", filter: "invert(90%) hue-rotate(180deg) saturate(0.8)" }}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+            <a
+              href="https://www.google.com/maps/search/Calle+Tullu+Mayu+Peru"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="absolute bottom-4 right-4 bg-primary text-primary-foreground px-4 py-2 rounded-xl font-bold text-sm flex items-center gap-2 shadow-lg hover:scale-105 transition-transform"
+            >
+              <Map size={16} />
+              Abrir en Maps
+            </a>
           </motion.div>
         </div>
       </div>
