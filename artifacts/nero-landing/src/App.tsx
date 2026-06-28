@@ -6,7 +6,7 @@ import { FaMoneyBillWave, FaCcVisa, FaCcMastercard, FaWhatsapp } from "react-ico
 // Import images
 import heroBg from "@assets/640441137_18314138470282607_1447525549953388347_n_1782608049434.jpg";
 import logoImg from "./assets/logo.png";
-import aboutImg from "./assets/about.png";
+import aboutImg from "@assets/11_1782610551616.jpg";
 import imgDesayunoCompleto from "./assets/desayuno-completo.png";
 import imgSandwich from "./assets/sandwich.png";
 import imgAvena from "./assets/avena.png";
