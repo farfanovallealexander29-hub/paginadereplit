@@ -5,6 +5,7 @@ import { FaMoneyBillWave, FaCcVisa, FaCcMastercard, FaWhatsapp } from "react-ico
 
 // Import images
 import heroBg from "@assets/640441137_18314138470282607_1447525549953388347_n_1782608049434.jpg";
+import logoImg from "./assets/logo.png";
 import aboutImg from "./assets/about.png";
 import imgDesayunoCompleto from "./assets/desayuno-completo.png";
 import imgSandwich from "./assets/sandwich.png";
@@ -84,9 +85,13 @@ function Navbar() {
   return (
     <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? "bg-background/95 backdrop-blur-md shadow-sm py-3" : "bg-transparent py-5"}`}>
       <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
-        <div className="font-display font-black text-2xl tracking-tight text-primary cursor-pointer" onClick={() => scrollTo("inicio")}>
-          Nero de la 375
-        </div>
+        <img
+          src={logoImg}
+          alt="Nero de la 375"
+          className="h-14 w-auto cursor-pointer"
+          onClick={() => scrollTo("inicio")}
+          data-testid="img-logo"
+        />
         
         {/* Desktop Nav */}
         <div className="hidden md:flex items-center gap-8">
@@ -485,7 +490,7 @@ function Footer() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid md:grid-cols-3 gap-12 mb-12 border-b border-background/10 pb-12">
           <div>
-            <h3 className="font-display font-black text-2xl mb-4 text-background">Nero de la 375</h3>
+            <img src={logoImg} alt="Nero de la 375" className="h-16 w-auto mb-4 brightness-0 invert" />
             <p className="text-background/70 max-w-sm">Sabor rápido, delicioso y para todos. El punto de encuentro en tu barrio.</p>
           </div>
           <div>
