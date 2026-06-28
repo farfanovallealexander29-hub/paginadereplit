@@ -243,7 +243,7 @@ function Menu() {
               >
                 <div className="relative h-48 md:h-56 overflow-hidden bg-muted">
                   <img src={item.image} alt={item.name} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-                  <div className="absolute top-4 right-4 bg-background/95 backdrop-blur text-foreground font-black px-3 py-1.5 rounded-lg shadow-sm">
+                  <div className="absolute top-4 right-4 bg-secondary text-secondary-foreground font-black px-3 py-1.5 rounded-lg shadow-sm">
                     {item.price}
                   </div>
                 </div>
@@ -284,7 +284,7 @@ function About() {
             viewport={{ once: true, margin: "-100px" }}
             variants={staggerContainer}
           >
-            <motion.div variants={fadeInUp} className="text-primary font-bold text-sm tracking-wider uppercase mb-2">Conócenos</motion.div>
+            <motion.div variants={fadeInUp} className="text-[hsl(210,90%,55%)] font-bold text-sm tracking-wider uppercase mb-2">Conócenos</motion.div>
             <motion.h2 variants={fadeInUp} className="text-4xl md:text-5xl font-black text-foreground mb-6">Hecho con cariño, servido con rapidez</motion.h2>
             <motion.p variants={fadeInUp} className="text-lg text-muted-foreground mb-6 leading-relaxed">
               En <strong className="text-foreground">Nero de la 375</strong> creemos que comer rico no tiene que ser complicado ni caro. Desde la Calle Tullu Mayu, preparamos cada plato con ingredientes frescos y mucho cariño. 
