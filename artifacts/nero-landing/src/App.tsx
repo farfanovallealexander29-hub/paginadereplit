@@ -4,7 +4,7 @@ import { MapPin, Clock, Phone, Map, ChevronRight, Menu as MenuIcon, X } from "lu
 import { FaMoneyBillWave, FaCcVisa, FaCcMastercard, FaWhatsapp } from "react-icons/fa";
 
 // Import images
-import heroBg from "./assets/hero-bg.png";
+import heroBg from "@assets/640441137_18314138470282607_1447525549953388347_n_1782608049434.jpg";
 import aboutImg from "./assets/about.png";
 import imgDesayunoCompleto from "./assets/desayuno-completo.png";
 import imgSandwich from "./assets/sandwich.png";
@@ -18,10 +18,16 @@ import imgPapas from "./assets/papas.png";
 import imgChifles from "./assets/chifles.png";
 import imgYuca from "./assets/yuca.png";
 import imgTequenos from "./assets/tequenos.png";
+import imgCeviche from "@assets/627690991_18310948201282607_858397903757470035_n_1782608049431.jpg";
+import imgChaufa from "@assets/641434363_18314138485282607_7982181740075841342_n_1782608049433.jpg";
 
 const WHATSAPP_LINK = "https://wa.me/51999999999?text=Hola%2C%20quiero%20hacer%20un%20pedido%20en%20Nero%20de%20la%20375";
 
 const menuData = {
+  especiales: [
+    { name: "Ceviche Clásico", description: "Pescado fresco en leche de tigre, con camote, chifles y cancha serrana", price: "S/ 18.00", image: imgCeviche },
+    { name: "Chaufa Mazónico", description: "Arroz chaufa estilo amazónico con cecina, plátano frito y huevo", price: "S/ 14.00", image: imgChaufa },
+  ],
   desayunos: [
     { name: "Desayuno Completo", description: "Huevos, pan, jugo y café", price: "S/ 8.00", image: imgDesayunoCompleto },
     { name: "Sandwich de Huevo", description: "Pan tostado con huevo frito y tomate", price: "S/ 4.50", image: imgSandwich },
@@ -184,9 +190,10 @@ function Hero() {
 }
 
 function Menu() {
-  const [activeTab, setActiveTab] = useState<"desayunos" | "vegetariana" | "frituras">("desayunos");
+  const [activeTab, setActiveTab] = useState<"especiales" | "desayunos" | "vegetariana" | "frituras">("especiales");
 
   const tabs = [
+    { id: "especiales", label: "Especiales" },
     { id: "desayunos", label: "Desayunos" },
     { id: "vegetariana", label: "Comida Vegetariana" },
     { id: "frituras", label: "Frituras" },
